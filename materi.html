@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Materi - InfoKu X</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1 class="logo">InfoKu X</h1>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="materi.html" class="aktif">Materi</a></li>
+        <li><a href="kuis.html">Kuis</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero-kecil">
+    <h2>Materi Informatika Kelas X</h2>
+    <p>Pilih bab, lalu klik subbab untuk membuka ringkasannya.</p>
+  </section>
+
+  <main class="container">
+
+    <div class="tab-bab" id="tabBab">
+      <button data-bab="1"><small>Bab 1</small><b>Data, Informasi, dan Validasinya</b></button>
+      <button data-bab="2"><small>Bab 2</small><b>Algoritma dan Struktur Data</b></button>
+      <button data-bab="3"><small>Bab 3</small><b>Teknologi dan Budaya Digital</b></button>
+      <button data-bab="4"><small>Bab 4</small><b>Keamanan dan Manajemen Informasi</b></button>
+    </div>
+
+    <!-- ===================== BAB 1 ===================== -->
+    <section class="panel" id="bab1">
+      <div class="kepala-bab">
+        <h3>Bab 1: Data, Informasi, dan Validasinya</h3>
+        <p class="tujuan"><b>Tujuan:</b> mampu mencari informasi dengan variabel yang lebih banyak, memahami ekosistem periksa fakta, mengumpulkan data, membaca lateral, serta menilai validitas data dan sumbernya.</p>
+        <div class="chips">
+          <span class="chip">variabel pencarian</span><span class="chip">web scraping</span><span class="chip">fakta</span><span class="chip">CRAAP</span><span class="chip">membaca lateral</span>
+        </div>
+      </div>
+
+      <details class="sub" open>
+        <summary>A. Pencarian dengan Banyak Variabel</summary>
+        <div class="isi">
+          <p>Mencari dengan kata kunci biasa sering menghasilkan ratusan juta halaman yang tidak relevan. Dengan menambahkan <b>variabel (parameter)</b> khusus, ruang pencarian dipersempit. Pada contoh di buku, hasil yang tadinya lebih dari 200 juta halaman turun menjadi kurang dari 500 halaman.</p>
+          <div class="tabel-bungkus"><table>
+            <tr><th>Variabel</th><th>Fungsi</th><th>Contoh</th></tr>
+            <tr><td><code>site:</code></td><td>Mencari di alamat (domain) tertentu</td><td><code>desainer site:linkedin.com</code></td></tr>
+            <tr><td><code>cache:</code></td><td>Melihat salinan sementara terbaru halaman web</td><td><code>programmer cache:jobstreet.com</code></td></tr>
+            <tr><td><code>inanchor:</code></td><td>Mencari teks pranala (anchor) tertentu</td><td><code>inanchor:alumni</code></td></tr>
+            <tr><td><code>inurl:</code></td><td>Kata kunci di dalam alamat URL</td><td><code>inurl:karir</code></td></tr>
+            <tr><td><code>intitle:</code></td><td>Kata kunci di judul halaman</td><td><code>intitle:lowongan</code></td></tr>
+            <tr><td><code>intext:</code></td><td>Kata kunci di isi (body) halaman</td><td><code>intext:"daftar"</code></td></tr>
+            <tr><td><code>daterange:</code></td><td>Konten dalam rentang tanggal tertentu</td><td><code>manajer daterange:2022-2023</code></td></tr>
+          </table></div>
+          <div class="catatan info">Operator lain yang membantu: tanda petik <code>"..."</code> untuk frasa persis, tanda minus <code>-</code> untuk mengecualikan kata, dan <code>OR</code> untuk salah satu kata.</div>
+          <p>Pencarian juga bisa memakai <b>gambar</b> atau suara, misalnya mengunggah gambar ke Google Lens untuk mencari gambar yang mirip.</p>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>B. Koleksi Data</summary>
+        <div class="isi">
+          <p><b>Scraping</b> adalah teknik menyalin data tertentu dari halaman web ke basis data, spreadsheet, atau tampilan lain untuk dianalisis. Contoh di buku: merangkum lowongan kerja yang tadinya harus di-scroll berkali-kali menjadi satu tabel ringkas.</p>
+          <h4>Langkah web scraping dengan Python (Google Colab)</h4>
+          <ol>
+            <li>Buka Google Colab, lalu buat notebook baru.</li>
+            <li>Cek lingkungan dengan program sederhana <code>print("Hello World")</code>.</li>
+            <li><b>Parsing</b>: mengambil kode halaman web secara utuh untuk dianalisis.</li>
+            <li>Telusuri halaman berikutnya dengan mengulang parsing.</li>
+            <li>Ambil data yang diperlukan (posisi, instansi, lokasi, gaji) dari tag HTML-nya.</li>
+            <li>Tampilkan data dalam bentuk tabel.</li>
+          </ol>
+          <p><b>Cara manual:</b> survei dengan kuesioner, misalnya memakai Google Forms, Microsoft Forms, atau SurveyMonkey, lalu hasilnya direkap dalam tabel.</p>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>C. Ekosistem Periksa Fakta</summary>
+        <div class="isi">
+          <p><b>Fakta</b> adalah informasi yang benar dan dapat dibuktikan dengan data yang objektif. <b>Ekosistem periksa fakta</b> adalah rangkaian proses dan pihak yang bekerja sama memverifikasi informasi untuk melawan informasi yang salah atau menyesatkan.</p>
+          <div class="tabel-bungkus"><table>
+            <tr><th>Komponen</th><th>Peran / contoh</th></tr>
+            <tr><td>Organisasi periksa fakta</td><td>Snopes, FactCheck.org; di Indonesia CekFakta.com dan Turnbackhoax.id</td></tr>
+            <tr><td>Jurnalis dan peneliti</td><td>Memeriksa fakta sebagai bagian pekerjaan, misalnya rubrik cek fakta media</td></tr>
+            <tr><td>Platform media sosial</td><td>Bekerja sama dengan organisasi periksa fakta untuk menandai informasi keliru</td></tr>
+            <tr><td>Teknologi AI</td><td>Membantu mengenali berita palsu</td></tr>
+            <tr><td>Komunitas online</td><td>Grup WhatsApp/Telegram, forum tempat anggota saling memeriksa informasi</td></tr>
+            <tr><td>Pendidikan media</td><td>Program yang mengajarkan literasi media dan periksa fakta</td></tr>
+            <tr><td>Regulasi dan kebijakan</td><td>Contoh: UU ITE (UU No. 11 Tahun 2008)</td></tr>
+            <tr><td>Publik</td><td>Makin banyak orang paham periksa fakta, makin efektif melawan hoaks</td></tr>
+          </table></div>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>D. Evaluasi Data dan Sumbernya</summary>
+        <div class="isi">
+          <p><b>Data yang valid</b> adalah data yang akurat dan dapat dipercaya. <b>Sumber data yang valid</b> adalah sumber yang kredibel, misalnya buku teks yang ditulis ahli atau jurnal ilmiah yang telah ditinjau para pakar.</p>
+          <h4>Tes CRAAP</h4>
+          <div class="tabel-bungkus"><table>
+            <tr><th>Huruf</th><th>Arti</th><th>Pertanyaan kunci</th></tr>
+            <tr><td><b>C</b></td><td>Currency (keaktualan)</td><td>Apakah sumber ini baru atau mencerminkan penelitian terkini?</td></tr>
+            <tr><td><b>R</b></td><td>Relevance (relevansi)</td><td>Apakah berkaitan dengan topik yang dikaji?</td></tr>
+            <tr><td><b>A</b></td><td>Authority (otoritas)</td><td>Apakah berasal dari penerbit atau pihak yang bereputasi?</td></tr>
+            <tr><td><b>A</b></td><td>Accuracy (keakuratan)</td><td>Apakah kesimpulannya didukung bukti yang logis?</td></tr>
+            <tr><td><b>P</b></td><td>Purpose (tujuan)</td><td>Untuk apa penulis membuat publikasi ini?</td></tr>
+          </table></div>
+          <h4>Membaca lateral</h4>
+          <p>Saat menemukan informasi di internet, jangan langsung percaya. <b>Keluar dari situs itu</b> dan cari informasi tambahan:</p>
+          <ol>
+            <li>Cari sumber asli informasi atau klaim.</li>
+            <li>Cari tahu siapa orang atau organisasi yang menyampaikannya.</li>
+            <li>Periksa kebenarannya lewat situs periksa fakta atau sumber lain yang bereputasi.</li>
+          </ol>
+          <div class="catatan">Contoh dari buku: pesan dari nomor tak dikenal yang menawarkan kerja paruh waktu bergaji besar. Bandingkan dengan pesan dari guru yang nomornya dikenal, lalu cek pengirim dan tawarannya sebelum percaya.</div>
+        </div>
+      </details>
+
+      <div class="cta-kuis"><span>Sudah paham Bab 1? Uji pemahamanmu!</span><a href="kuis.html?bab=1">Kerjakan Kuis Bab 1</a></div>
+    </section>
+
+    <!-- ===================== BAB 2 ===================== -->
+    <section class="panel" id="bab2">
+      <div class="kepala-bab">
+        <h3>Bab 2: Algoritma dan Struktur Data</h3>
+        <p class="tujuan"><b>Tujuan:</b> mampu membuat rancangan program sederhana dalam bentuk pseudokode dengan menerapkan struktur data standar.</p>
+        <div class="chips">
+          <span class="chip">algoritma</span><span class="chip">diagram alir</span><span class="chip">pseudokode</span><span class="chip">percabangan</span><span class="chip">perulangan</span><span class="chip">stack</span><span class="chip">queue</span>
+        </div>
+      </div>
+
+      <details class="sub" open>
+        <summary>A. Mengenal Algoritma dan Pemrograman</summary>
+        <div class="isi">
+          <p><b>Algoritma</b> adalah kumpulan instruksi yang terstruktur dan terbatas untuk menyelesaikan suatu masalah, seperti "resep" memasak. Algoritma lahir dari berpikir komputasional. Algoritma ditulis agar dipahami <b>manusia</b>, sedangkan program ditulis agar dipahami <b>mesin</b>.</p>
+          <h4>Diagram alir (flowchart)</h4>
+          <div class="tabel-bungkus"><table>
+            <tr><th>Simbol</th><th>Makna</th></tr>
+            <tr><td>Garis alir</td><td>Arah aliran program</td></tr>
+            <tr><td>Terminator</td><td>Titik awal (START) atau akhir (END)</td></tr>
+            <tr><td>Proses</td><td>Kegiatan komputasi, misalnya operasi aritmatika</td></tr>
+            <tr><td>Percabangan</td><td>Titik keputusan berdasarkan kondisi (Yes/No)</td></tr>
+            <tr><td>Input/Output</td><td>Menerima data atau menampilkan informasi</td></tr>
+            <tr><td>Subprogram</td><td>Memanggil proses lain yang sudah didefinisikan</td></tr>
+            <tr><td>Penghubung</td><td>Menghubungkan titik dalam satu halaman atau antarhalaman</td></tr>
+          </table></div>
+          <h4>Pseudokode</h4>
+          <p>Bahasa informal buatan manusia untuk merepresentasikan algoritma. Prinsipnya: satu baris satu pernyataan, dan <b>indentasi</b> menunjukkan hierarki. Contoh menghitung luas persegi:</p>
+<pre><code>BACA sisi
+luas ← sisi * sisi
+CETAK luas</code></pre>
+          <p>Untuk memahami alur algoritma, lakukan <b>penelusuran (tracing)</b> memakai tabel tiga bagian: masukan, nilai variabel, dan keluaran.</p>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>B. Membuat Program Sesuai Struktur Kendalinya</summary>
+        <div class="isi">
+          <p>Buku memakai <b>bahasa C</b> untuk memperkenalkan empat elemen generik pemrograman prosedural: <b>variabel, ekspresi, struktur kontrol percabangan, dan struktur kontrol perulangan</b>.</p>
+
+          <h4>1. Ekspresi dan operator</h4>
+          <ul>
+            <li>Berdasarkan jumlah operand: unary (<code>-a</code>), binary (<code>a+b</code>), ternary (<code>a ? b : c</code>).</li>
+            <li>Operator penugasan <code>=</code> berarti memberi nilai, bukan "sama dengan" seperti di matematika.</li>
+            <li>Penugasan majemuk: <code>b += 5</code> sama dengan <code>b = b + 5</code>.</li>
+          </ul>
+          <div class="tabel-bungkus"><table>
+            <tr><th>Jenis</th><th>Operator</th></tr>
+            <tr><td>Aritmatika</td><td><code>+  -  *  /  %</code> (% = sisa bagi)</td></tr>
+            <tr><td>Kesamaan</td><td><code>==  !=</code></td></tr>
+            <tr><td>Relasional</td><td><code>&gt;  &lt;  &gt;=  &lt;=</code></td></tr>
+            <tr><td>Logika</td><td><code>&amp;&amp;</code> (AND), <code>||</code> (OR), <code>!</code> (NOT)</td></tr>
+            <tr><td>Increment / decrement</td><td><code>++</code> menambah 1, <code>--</code> mengurangi 1</td></tr>
+          </table></div>
+          <div class="catatan info">Prefix <code>y = ++x</code> menaikkan x dulu baru dipakai. Postfix <code>y = x++</code> memakai nilai x dulu baru dinaikkan. Jika x = 1, hasil prefix: x=2, y=2. Hasil postfix: x=2, y=1.</div>
+
+          <h4>2. Percabangan</h4>
+<pre><code>if (bilangan % 2 == 0)
+    printf("Bilangan Genap\n");
+else
+    printf("Bilangan Ganjil\n");</code></pre>
+          <p>Ada juga <b>switch-case</b> untuk banyak cabang, dan percabangan <b>bersarang</b> (nested).</p>
+
+          <h4>3. Perulangan</h4>
+          <div class="tabel-bungkus"><table>
+            <tr><th>Jenis</th><th>Kapan dipakai</th></tr>
+            <tr><td><code>for</code></td><td>Jumlah perulangan sudah diketahui</td></tr>
+            <tr><td><code>while</code></td><td>Hanya tahu kondisi berhenti; kondisi dicek dulu</td></tr>
+            <tr><td><code>do...while</code></td><td>Seperti while, tetapi <b>pasti dijalankan minimal satu kali</b></td></tr>
+          </table></div>
+<pre><code>for (i = 0; i &lt; n; i++) {
+    printf("%d\n", i);
+}</code></pre>
+          <div class="catatan awas">Pastikan kondisi berhenti pasti tercapai. Jika tidak, terjadi <b>infinite loop</b> (perulangan tak terbatas).</div>
+
+          <h4>4. Fungsi dan rekursi</h4>
+          <p>Fungsi adalah kumpulan pernyataan dengan tujuan tertentu, punya nama, parameter, dan nilai kembalian (prototipe). Variabel di dalam fungsi bersifat <b>lokal</b>. <b>Fungsi rekursif</b> memanggil dirinya sendiri dan harus punya <b>langkah basis</b> (berhenti) dan <b>langkah rekursif</b>.</p>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>C. Memilih Algoritma: Pencarian dan Pengurutan</summary>
+        <div class="isi">
+          <p><b>Pencarian (searching)</b> adalah usaha menemukan objek yang memenuhi kriteria dalam sekumpulan objek. Unsurnya: sekumpulan objek, kriteria yang dicari, dan pengecekan apakah objek memenuhi kriteria.</p>
+          <p><b>Pengurutan (sorting)</b> adalah menyusun objek menurut aturan tertentu, misalnya menaik atau menurun. Dua langkah pentingnya: membandingkan dan menempatkan.</p>
+          <div class="tabel-bungkus"><table>
+            <tr><th>Algoritma</th><th>Cara kerja</th></tr>
+            <tr><td>Bubble sort</td><td>Membandingkan dua elemen berdekatan dan menukarnya jika salah urutan, diulang hingga terurut</td></tr>
+            <tr><td>Insertion sort</td><td>Mengambil elemen satu per satu lalu menyisipkannya ke posisi yang tepat pada bagian yang sudah terurut</td></tr>
+            <tr><td>Selection sort</td><td>Mencari nilai terkecil di bagian belum terurut, lalu menukarnya ke posisi paling depan</td></tr>
+          </table></div>
+
+          <div class="demo">
+            <h4>🔬 Coba sendiri: Bubble Sort</h4>
+            <p>Klik "Langkah berikutnya" untuk melihat satu perbandingan. Kuning = sedang dibandingkan, merah = ditukar, hijau = sudah di posisi akhir.</p>
+            <div class="kotak-data" id="sortKotak"></div>
+            <div class="log" id="sortLog"></div>
+            <div class="baris">
+              <button id="sortLangkah">Langkah berikutnya</button>
+              <button class="sekunder" id="sortAcak">Acak data</button>
+              <button class="sekunder" id="sortReset">Reset (2,3,7,6,5)</button>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>D. Memilih Struktur Data: Stack dan Queue</summary>
+        <div class="isi">
+          <div class="tabel-bungkus"><table>
+            <tr><th></th><th>Antrean (Queue)</th><th>Tumpukan (Stack)</th></tr>
+            <tr><td>Prinsip</td><td><b>FIFO</b> (First In First Out)</td><td><b>LIFO</b> (Last In First Out)</td></tr>
+            <tr><td>Operasi</td><td>ENQUEUE (masuk), DEQUEUE (keluar)</td><td>PUSH (masuk), POP (keluar)</td></tr>
+            <tr><td>Contoh</td><td>Antrean loket, antrean dokumen printer</td><td>Tumpukan piring, tombol Back browser, Undo dan Redo</td></tr>
+          </table></div>
+
+          <div class="demo">
+            <h4>🔬 Coba sendiri: Stack dan Queue</h4>
+            <div class="baris">
+              <input type="number" id="sqAngka" value="5" style="width:90px">
+              <span class="label-kecil">angka yang dimasukkan</span>
+            </div>
+            <div class="dua-kolom">
+              <div>
+                <b>Stack (tumpukan)</b>
+                <div class="baris"><button id="btnPush">PUSH</button><button class="sekunder" id="btnPop">POP</button></div>
+                <div class="tumpuk" id="stackKotak"></div>
+                <div class="label-kecil">Yang paling atas keluar lebih dulu</div>
+              </div>
+              <div>
+                <b>Queue (antrean)</b>
+                <div class="baris"><button id="btnEnq">ENQUEUE</button><button class="sekunder" id="btnDeq">DEQUEUE</button></div>
+                <div class="antre" id="queueKotak"></div>
+                <div class="label-kecil">Yang paling kiri keluar lebih dulu</div>
+              </div>
+            </div>
+            <div class="log" id="sqLog"></div>
+          </div>
+        </div>
+      </details>
+
+      <div class="cta-kuis"><span>Sudah paham Bab 2? Uji pemahamanmu!</span><a href="kuis.html?bab=2">Kerjakan Kuis Bab 2</a></div>
+    </section>
+
+    <!-- ===================== BAB 3 ===================== -->
+    <section class="panel" id="bab3">
+      <div class="kepala-bab">
+        <h3>Bab 3: Teknologi dan Budaya Digital</h3>
+        <p class="tujuan"><b>Tujuan:</b> memahami input, proses, dan output pada komputer, memanfaatkan perkakas digital dengan menghargai hak kekayaan intelektual, mengenal profesi bidang informatika, serta digitalisasi budaya Indonesia.</p>
+        <div class="chips">
+          <span class="chip">sistem komputer</span><span class="chip">sistem operasi</span><span class="chip">OLE</span><span class="chip">mail merge</span><span class="chip">lisensi</span><span class="chip">karier</span>
+        </div>
+      </div>
+
+      <details class="sub" open>
+        <summary>A. Sistem Komputer</summary>
+        <div class="isi">
+          <p>Komputer menerima masukan, mengolahnya, dan menghasilkan keluaran. Sebagian besar komputer memakai <b>arsitektur Von Neumann</b>: perangkat masukan, CPU (unit kontrol dan unit aritmatika/logika), memori, dan perangkat keluaran.</p>
+          <h4>Komponen sistem komputer</h4>
+          <ul>
+            <li><b>Perangkat keras (hardware)</b>: komponen fisik, misalnya mouse, keyboard, CPU, RAM, harddisk/SSD, monitor, printer.</li>
+            <li><b>Perangkat lunak (software)</b>: kode program yang menjembatani pengguna dengan perangkat keras, misalnya sistem operasi dan aplikasi.</li>
+            <li><b>Pengguna</b>: orang yang mengoperasikan komputer.</li>
+          </ul>
+          <h4>Jenis komputer menurut ukuran</h4>
+          <div class="tabel-bungkus"><table>
+            <tr><th>Jenis</th><th>Ciri</th></tr>
+            <tr><td>Mikrokomputer</td><td>Paling kecil dan murah, paling banyak dipakai. Contoh: smartphone, tablet, Raspberry Pi, Arduino</td></tr>
+            <tr><td>Komputer personal (PC)</td><td>Desktop atau laptop untuk penggunaan pribadi</td></tr>
+            <tr><td>Mini PC</td><td>Peralihan dari PC ke komputer industri kecil</td></tr>
+            <tr><td>Minikomputer</td><td>Lebih besar dari PC, untuk perusahaan skala menengah</td></tr>
+            <tr><td>Mainframe</td><td>Dipakai perusahaan besar sebagai server</td></tr>
+            <tr><td>Superkomputer</td><td>Terbesar dan terkuat, kinerja diukur dalam FLOPS</td></tr>
+          </table></div>
+          <h4>Sistem operasi</h4>
+          <p>Perantara antara perangkat keras dan aplikasi. Contoh: Windows, macOS, Linux, Android. Tugasnya antara lain menyediakan antarmuka, mengelola file, memori, prosesor, perangkat keras, keamanan (misalnya login), dan menangani interupsi.</p>
+          <p>Untuk <b>multitasking</b>, sistem operasi memakai algoritma penjadwalan <b>round robin</b>: setiap proses diberi jatah waktu CPU (time slice) yang sama secara bergiliran dalam urutan melingkar.</p>
+          <h4>Bagaimana CPU bekerja</h4>
+          <p>CPU mengulang siklus <b>ambil (fetch), terjemahkan (decode), dan jalankan (execute)</b> selama komputer menyala. Setiap lokasi memori punya alamat, seperti nomor kotak penyimpan.</p>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>B. Otomatisasi dengan Perangkat Lunak Perkantoran</summary>
+        <div class="isi">
+          <div class="tabel-bungkus"><table>
+            <tr><th>Jenis aplikasi</th><th>Fungsi</th><th>Contoh</th></tr>
+            <tr><td>Pengolah kata</td><td>Membuat surat, laporan</td><td>Microsoft Word, Google Docs</td></tr>
+            <tr><td>Pengolah angka (spreadsheet)</td><td>Mengelola data berbentuk tabel, menghitung, membuat diagram</td><td>Microsoft Excel, Google Sheets</td></tr>
+            <tr><td>Pembuat presentasi</td><td>Membuat slide</td><td>PowerPoint, Google Slides</td></tr>
+          </table></div>
+          <h4>Integrasi antaraplikasi</h4>
+          <ul>
+            <li><b>Cut, Copy, Paste</b> lewat clipboard.</li>
+            <li><b>Fitur menu aplikasi</b>, misalnya Insert Chart di Word otomatis membuka lembar kerja Excel.</li>
+            <li><b>Object Linking and Embedding (OLE)</b>: objek dari aplikasi lain disisipkan dan tertaut. Jika data sumber di Excel diubah, objek di Word atau PowerPoint ikut berubah.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>C. Pemrosesan Dokumen</summary>
+        <div class="isi">
+          <h4>Mail Merge</h4>
+          <p>Fitur untuk membuat surat, amplop, atau undangan berulang dengan bagian yang berbeda (nama, alamat). Cukup satu dokumen Word dan satu daftar data (misalnya Excel). Menunya: <b>Mailings → Select recipients → Use an existing list → Insert Merge Field → Preview Results</b>.</p>
+          <h4>Daftar isi otomatis</h4>
+          <p>Word membuat daftar isi dari teks yang diberi gaya <b>Heading 1, Heading 2, Heading 3</b>. Jika isi berubah, klik kanan daftar isi lalu pilih <b>Update Field</b>.</p>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>D. Budaya Baru di Era Informatika</summary>
+        <div class="isi">
+          <p>Era Industri 4.0 dan <b>Masyarakat 5.0 (Society 5.0)</b> membuat manusia hidup di dunia fisik sekaligus dunia siber. Urutannya: masyarakat pemburu (1.0), pertanian (2.0), industri (3.0), informasi (4.0), dan Society 5.0 yang berpusat pada manusia.</p>
+          <p>Industri teknologi informasi tumbuh pesat, termasuk startup di Indonesia seperti Go-Jek, Traveloka, Tokopedia, dan Bukalapak. Karena inovasi adalah karya intelektual, perlindungan <b>hak kekayaan intelektual (HaKI)</b> sangat penting. Di Indonesia, hak cipta diatur dalam UU No. 28 Tahun 2014.</p>
+          <h4>Jenis lisensi perangkat lunak</h4>
+          <div class="tabel-bungkus"><table>
+            <tr><th>Lisensi</th><th>Ciri</th></tr>
+            <tr><td>Komersial</td><td>Berbayar dan paling banyak batasan (jumlah instalasi, dilarang menggandakan atau mengubah kode)</td></tr>
+            <tr><td>Gratis (freeware)</td><td>Gratis dipakai, tetapi tetap ada batasan. Shareware gratis hanya selama masa percobaan</td></tr>
+            <tr><td>Free/Open Source</td><td>Kode sumber boleh dilihat, diubah, dan dibagikan. Contoh: Linux</td></tr>
+            <tr><td>Domain publik</td><td>Hak cipta dilepas sehingga bebas dipakai tanpa batasan</td></tr>
+          </table></div>
+          <div class="catatan awas">Membajak perangkat lunak adalah tindakan melawan hukum. Alternatifnya, pakai perangkat lunak gratis atau open source yang kemampuannya sering sudah mencukupi.</div>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>E. Karier dan Sertifikasi di Bidang Informatika</summary>
+        <div class="isi">
+          <p>Orang di bidang ini biasanya menyebut dirinya bekerja di <b>teknologi informasi (IT)</b>. Posisinya terus berkembang mengikuti kebutuhan industri.</p>
+          <div class="tabel-bungkus"><table>
+            <tr><th>Posisi</th><th>Tugas singkat</th></tr>
+            <tr><td>Computer Programmer</td><td>Menulis program dari desain yang sudah dibuat</td></tr>
+            <tr><td>Software Engineer / Developer</td><td>Mengembangkan, menguji, dan merawat perangkat lunak</td></tr>
+            <tr><td>Web Developer / Web Designer</td><td>Membuat web / merancang antarmuka web</td></tr>
+            <tr><td>Database Administrator</td><td>Mengelola dan memelihara basis data</td></tr>
+            <tr><td>Network Administrator</td><td>Memelihara dan mengelola infrastruktur jaringan</td></tr>
+            <tr><td>Systems Analyst</td><td>Menerjemahkan tujuan bisnis menjadi spesifikasi sistem informasi</td></tr>
+            <tr><td>Data Scientist</td><td>Membuat model statistik prediktif dari data besar</td></tr>
+            <tr><td>Mobile Apps Developer</td><td>Mengembangkan aplikasi seluler</td></tr>
+          </table></div>
+          <p><b>Sertifikasi</b> adalah pengakuan kompetensi setelah lulus ujian dari badan yang berwenang, misalnya Microsoft, Google, Oracle, Cisco, atau Kementerian Komunikasi dan Informatika. Kompetensi informatika juga bisa dipelajari secara otodidak dan lewat komunitas.</p>
+        </div>
+      </details>
+
+      <div class="cta-kuis"><span>Sudah paham Bab 3? Uji pemahamanmu!</span><a href="kuis.html?bab=3">Kerjakan Kuis Bab 3</a></div>
+    </section>
+
+    <!-- ===================== BAB 4 ===================== -->
+    <section class="panel" id="bab4">
+      <div class="kepala-bab">
+        <h3>Bab 4: Keamanan dan Manajemen Informasi</h3>
+        <p class="tujuan"><b>Tujuan:</b> memahami konsep dan penerapan keamanan serta manajemen informasi yang dimiliki di dunia digital dan internet.</p>
+        <div class="chips">
+          <span class="chip">CIA</span><span class="chip">alamat IP</span><span class="chip">enkripsi</span><span class="chip">autentikasi</span><span class="chip">kata sandi</span><span class="chip">konten negatif</span>
+        </div>
+      </div>
+
+      <details class="sub" open>
+        <summary>A. Pendahuluan: Keamanan dan Manajemen Informasi</summary>
+        <div class="isi">
+          <p><b>Data</b> adalah fakta mentah, sedangkan <b>informasi</b> adalah hasil pengolahan data yang sudah bermakna. Contoh: angka 160 belum bermakna, tetapi "160 cm" menjadi informasi tinggi badan.</p>
+          <h4>Prinsip CIA</h4>
+          <div class="tabel-bungkus"><table>
+            <tr><th>Prinsip</th><th>Arti</th></tr>
+            <tr><td><b>C</b>onfidentiality (kerahasiaan)</td><td>Informasi hanya bisa diakses pihak yang berhak</td></tr>
+            <tr><td><b>I</b>ntegrity (integritas)</td><td>Informasi tetap utuh, akurat, dan tidak berubah tanpa izin</td></tr>
+            <tr><td><b>A</b>vailability (ketersediaan)</td><td>Informasi tersedia bagi yang berhak saat dibutuhkan</td></tr>
+          </table></div>
+          <p><b>Manajemen informasi</b> mencakup pengumpulan, penyimpanan, pengelolaan, dan analisis informasi di lingkungan online.</p>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>B. Jaringan Komputer dan Internet</summary>
+        <div class="isi">
+          <p><b>Jaringan komputer</b> adalah dua perangkat atau lebih yang terhubung memakai sistem komunikasi standar TCP/IP. <b>Jaringan lokal (LAN)</b> mencakup area terbatas seperti rumah, sekolah, atau kantor. <b>Internet</b> (interconnected-network) menghubungkan perangkat di seluruh dunia dan awalnya berasal dari proyek ARPANET tahun 1969.</p>
+          <h4>Alamat IP</h4>
+          <p>Identitas unik tiap perangkat di jaringan, seperti alamat rumah. Terdiri dari <b>32 bit</b> yang dibagi 4 bagian (masing-masing 8 bit), lalu ditulis dalam desimal. IP di jaringan lokal disebut <b>IP private</b>, di internet disebut <b>IP public</b>.</p>
+          <h4>Konektivitas internet</h4>
+          <ul>
+            <li><b>Berkabel</b>: Dial-Up lewat telepon (PSTN, maksimum 56 Kbps) dan LAN.</li>
+            <li><b>Nirkabel</b>: GPRS, wifi (2,4 GHz, praktis tetapi jangkauan terbatas), dan satelit (cepat tetapi mahal).</li>
+          </ul>
+          <div class="tabel-bungkus"><table>
+            <tr><th>Jaringan seluler</th><th>Kecepatan (menurut buku)</th></tr>
+            <tr><td>GPRS</td><td>35 – 171 Kbps</td></tr>
+            <tr><td>EDGE</td><td>120 – 384 Kbps</td></tr>
+            <tr><td>3G</td><td>384 Kbps – 2 Mbps</td></tr>
+            <tr><td>HSPA (3.5G)</td><td>600 Kbps – 10 Mbps</td></tr>
+            <tr><td>4G/LTE</td><td>hingga 100 Mbps</td></tr>
+            <tr><td>5G</td><td>maksimum 10 Gbps</td></tr>
+          </table></div>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>C. Proteksi Data di Internet</summary>
+        <div class="isi">
+          <h4>1. Firewall</h4>
+          <p>Memantau dan mengontrol lalu lintas jaringan berdasarkan aturan keamanan, misalnya memblokir situs tertentu di jaringan sekolah.</p>
+
+          <h4>2. Enkripsi</h4>
+          <p>Mengodekan data sebelum dikirim sehingga tidak bisa dibaca sebelum didekripsi (dikembalikan ke bentuk asli). Data asli disebut <i>plaintext</i>, hasil enkripsi disebut <i>ciphertext</i>.</p>
+          <div class="demo">
+            <h4>🔬 Coba sendiri: Vigenère Cipher</h4>
+            <p>Huruf A–Z saja yang dienkripsi; karakter lain dibiarkan. Contoh dari buku: pesan <code>PESAN_INI_ASLI</code> dengan kunci <code>INFORMATIKA</code>.</p>
+            <div class="baris">
+              <input type="text" id="vigPesan" value="PESAN_INI_ASLI" placeholder="Pesan">
+              <input type="text" id="vigKunci" value="INFORMATIKA" placeholder="Kunci (huruf)">
+            </div>
+            <div class="baris">
+              <button id="vigEnkripsi">Enkripsi</button>
+              <button class="sekunder" id="vigDekripsi">Dekripsi</button>
+            </div>
+            <div class="hasil-demo" id="vigHasil"></div>
+          </div>
+
+          <h4>3. Antivirus dan aplikasi terpercaya</h4>
+          <ul>
+            <li>Antivirus mendeteksi malware dengan mencocokkan <b>signature</b> (tanda tangan) virus, dan memantau <b>perilaku mencurigakan</b>. File berbahaya dikarantina.</li>
+            <li><b>Trusted application</b> adalah aplikasi dari pengembang bersertifikat digital. Mematikan pembatasan ini (misalnya <i>jailbreaking</i> di iPhone) menambah risiko terkena virus.</li>
+          </ul>
+
+          <h4>4. Autentikasi</h4>
+          <p>Proses memastikan suatu objek (situs, pengguna, dokumen) benar-benar asli.</p>
+          <ul>
+            <li><b>Autentikasi web</b>: memastikan situs asli, misalnya agar tidak tertipu phishing dan pharming.</li>
+            <li><b>Autentikasi pengguna</b>: umumnya username dan password.</li>
+            <li><b>Biometrik</b>: sidik jari, suara, wajah, iris atau retina mata, DNA.</li>
+            <li><b>Autentikasi dua langkah (2FA)</b>: kata sandi (yang kamu ketahui) ditambah kode ke ponsel (yang kamu miliki).</li>
+          </ul>
+          <div class="catatan info"><b>Multifaktor</b> memakai minimal dua item dari <u>kategori berbeda</u>: (1) yang diketahui (password, PIN), (2) yang melekat pada diri (sidik jari, suara), (3) yang dimiliki (kartu, ponsel, token). Password + PIN <u>bukan</u> multifaktor karena sama-sama kategori (1).</div>
+        </div>
+      </details>
+
+      <details class="sub">
+        <summary>D. Meningkatkan Keamanan Informasi</summary>
+        <div class="isi">
+          <h4>1. Fitur keamanan sistem operasi</h4>
+          <p>Contoh Windows Security: Virus and Threat Protection, Account Protection, Firewall and Network Protection, App and Browser Control, Device Security, serta Device Performance and Health.</p>
+
+          <h4>2. Fitur keamanan peramban (browser)</h4>
+          <ul>
+            <li><b>Periksa alamat situs</b>. Contoh situs palsu: <code>klikbca.com</code> vs <code>klickbca.com</code> (beda satu huruf).</li>
+            <li>Pastikan memakai <b>HTTPS</b> (ada simbol gembok) yang mengenkripsi komunikasi lewat TLS/SSL.</li>
+            <li>Perbarui peramban secara berkala.</li>
+            <li><b>Cookie</b> menyimpan riwayat penjelajahan untuk rekomendasi dan iklan. Kamu bisa menolak cookie atau memakai mode pribadi (Incognito di Chrome, InPrivate di Edge, Private Window di Firefox dan Safari).</li>
+            <li>Aktivitas pada akun (misalnya Facebook) tetap tercatat di server walaupun cookie dinonaktifkan.</li>
+          </ul>
+
+          <h4>3. Konten negatif</h4>
+          <p>Contoh: kekerasan, pelecehan, kebencian dan diskriminasi, disinformasi, cyberbullying, dan pelanggaran privasi. Cara menyaringnya: perangkat lunak penyaring, <b>DNS Internet Sehat</b>, kontrol orang tua, memperbarui perangkat, edukasi, mesin pencari aman, dan melaporkan konten negatif.</p>
+
+          <h4>4. Pengelolaan kata sandi</h4>
+          <p><b>Password manager</b> (Google Password Manager, LastPass, 1Password, Bitwarden) menyimpan kata sandi dengan aman, mengisi otomatis, membuat kata sandi kuat, dan memeriksa keamanan kata sandi.</p>
+
+          <h4>5. Konfigurasi privasi dan keamanan akun</h4>
+          <ol>
+            <li>Kata sandi yang kuat (kombinasi huruf, angka, karakter khusus)</li>
+            <li>Autentikasi dua faktor</li>
+            <li>Pengaturan privasi</li>
+            <li>Notifikasi keamanan</li>
+            <li>Izin aplikasi dan permainan</li>
+            <li>Pembaruan perangkat lunak</li>
+            <li>Keluar dari sesi di perangkat umum</li>
+            <li>Backup data</li>
+            <li>Tinjau aplikasi pihak ketiga</li>
+            <li>Pengaturan lokasi</li>
+          </ol>
+        </div>
+      </details>
+
+      <div class="cta-kuis"><span>Sudah paham Bab 4? Uji pemahamanmu!</span><a href="kuis.html?bab=4">Kerjakan Kuis Bab 4</a></div>
+    </section>
+
+    <p class="sumber">Sumber: Mushthofa, dkk. (2023). <i>Informatika untuk SMA/MA/SMK/MAK Kelas X (Edisi Revisi)</i>. Jakarta: Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. Ringkasan disusun ulang untuk keperluan media pembelajaran.</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 InfoKu X - Belajar informatika jadi lebih mudah dan menyenangkan.</p>
+  </footer>
+
+  <script src="js/materi.js"></script>
+</body>
+</html>

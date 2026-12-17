@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuis - InfoKu X</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1 class="logo">InfoKu X</h1>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="materi.html">Materi</a></li>
+        <li><a href="kuis.html" class="aktif">Kuis</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero-kecil">
+    <h2>Kuis Informatika Kelas X</h2>
+    <p>10 soal pilihan ganda per bab, lengkap dengan pembahasan.</p>
+  </section>
+
+  <main class="container">
+
+    <!-- Layar 1: pilih bab -->
+    <div id="layarPilih">
+      <h2>Pilih bab yang ingin diuji</h2>
+      <div class="pilih-bab">
+        <button class="kartu-bab" data-bab="1"><span class="no">1</span><b>Data, Informasi, dan Validasinya</b><small>10 soal</small></button>
+        <button class="kartu-bab" data-bab="2"><span class="no">2</span><b>Algoritma dan Struktur Data</b><small>10 soal</small></button>
+        <button class="kartu-bab" data-bab="3"><span class="no">3</span><b>Teknologi dan Budaya Digital</b><small>10 soal</small></button>
+        <button class="kartu-bab" data-bab="4"><span class="no">4</span><b>Keamanan dan Manajemen Informasi</b><small>10 soal</small></button>
+        <button class="kartu-bab" data-bab="semua"><span class="no">★</span><b>Semua Bab</b><small>40 soal, diacak</small></button>
+      </div>
+    </div>
+
+    <!-- Layar 2: soal -->
+    <div id="layarSoal" class="sembunyi">
+      <div class="kuis-atas">
+        <span id="judulKuis"></span>
+        <span id="nomorSoal"></span>
+      </div>
+      <div class="progres"><div id="bilahProgres"></div></div>
+      <div class="kartu-soal">
+        <h3 id="teksSoal"></h3>
+        <div id="daftarOpsi"></div>
+        <div class="penjelasan" id="penjelasan"></div>
+        <div class="kuis-bawah"><button id="tombolLanjut" class="sembunyi">Lanjut</button></div>
+      </div>
+    </div>
+
+    <!-- Layar 3: hasil -->
+    <div id="layarHasil" class="sembunyi">
+      <div class="hasil-akhir">
+        <h2 id="judulHasil"></h2>
+        <div class="lingkaran"><b id="angkaNilai"></b><span id="ketSkor"></span></div>
+        <p id="pesanHasil"></p>
+        <div class="aksi">
+          <button id="ulangi">Ulangi kuis ini</button>
+          <button class="sekunder" id="kePilih">Pilih bab lain</button>
+          <button class="sekunder" onclick="location.href='materi.html'">Baca materi lagi</button>
+        </div>
+        <div class="tinjau" id="tinjau"></div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 InfoKu X - Belajar informatika jadi lebih mudah dan menyenangkan.</p>
+  </footer>
+
+  <script src="js/kuis.js"></script>
+</body>
+</html>
